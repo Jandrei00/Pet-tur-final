@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pets Felizes — Cuidados com Amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">🐾</span>
+        <span>Pets Felizes</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#precos">Preços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato" class="btn-nav">Agendar</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#precos">Preços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Agendar</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="hero-shape hero-shape-2"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-text" data-animate>
+        <span class="hero-badge">🐶 Serviço especializado em pets</span>
+        <h1>Seu pet merece <em>cuidado de verdade</em></h1>
+        <p>Passeios, consultas veterinárias e compras no pet shop — tudo para o bem-estar do seu amigo peludo, mesmo com sua agenda lotada.</p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn btn-primary">Agende agora</a>
+          <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>+500</strong>
+            <span>Pets atendidos</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>4.9★</strong>
+            <span>Avaliação média</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>3 anos</strong>
+            <span>De experiência</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-carousel" data-animate data-delay="200">
+        <div class="carousel-track" id="carousel-track">
+          <div class="carousel-slide">
+            <img src="https://images.unsplash.com/photo-1601758177266-bc599de87707?w=600&q=80" alt="Passeio com cão" loading="lazy">
+            <div class="slide-label">
+              <span class="slide-icon">🦮</span>
+              <div>
+                <strong>Passeio</strong>
+                <p>Aventuras diárias para cães ansiosos</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-slide">
+            <img src="https://images.unsplash.com/photo-1526526431900-88eb525f1e4a?w=600&q=80" alt="Veterinário" loading="lazy">
+            <div class="slide-label">
+              <span class="slide-icon">🩺</span>
+              <div>
+                <strong>Veterinário</strong>
+                <p>Saúde em primeiro lugar</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-slide">
+            <img src="https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?w=600&q=80" alt="Pet Shop" loading="lazy">
+            <div class="slide-label">
+              <span class="slide-icon">🛍️</span>
+              <div>
+                <strong>Pet Shop</strong>
+                <p>Tudo que seu bichinho adora</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-dots" id="carousel-dots">
+          <button class="dot active" aria-label="Slide 1"></button>
+          <button class="dot" aria-label="Slide 2"></button>
+          <button class="dot" aria-label="Slide 3"></button>
+        </div>
+        <button class="carousel-btn prev" id="carousel-prev" aria-label="Anterior">&#8592;</button>
+        <button class="carousel-btn next" id="carousel-next" aria-label="Próximo">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUE NÓS -->
+  <section class="why-us" id="porque">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Por que nos escolher?</span>
+        <h2>Cuidamos do seu pet como <em>família</em></h2>
+        <p>Com profissionais apaixonados e serviços de qualidade, garantimos o melhor para o seu animal.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" data-animate>
+          <div class="why-icon">👨‍⚕️</div>
+          <h3>Profissionais Qualificados</h3>
+          <p>Nossos cuidadores são certificados e apaixonados por animais, prontos para atender cada necessidade do seu pet.</p>
+        </div>
+        <div class="why-card" data-animate data-delay="100">
+          <div class="why-icon">❤️</div>
+          <h3>Amor e Atenção</h3>
+          <p>Seu pet não é só um cliente — é parte da nossa família. Cada visita é tratada com carinho especial.</p>
+        </div>
+        <div class="why-card" data-animate data-delay="200">
+          <div class="why-icon">📅</div>
+          <h3>Agendamento Flexível</h3>
+          <p>Horários que se encaixam na sua rotina. App, telefone ou WhatsApp — você escolhe como agendar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">O que oferecemos</span>
+        <h2>Serviços <em>completos</em> para seu pet</h2>
+        <p>Tudo que seu bichinho precisa em um só lugar.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-animate>
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1602027439122-724dff5d9bc7?w=600&q=80" alt="Passeio Diário de Cães" loading="lazy">
+            <div class="service-overlay">
+              <a href="#contato" class="btn btn-white">Saiba mais</a>
+            </div>
+          </div>
+          <div class="service-body">
+            <span class="service-emoji">🦮</span>
+            <h3>Passeio Diário de Cães</h3>
+            <p>Exercícios e socialização para manter seu cão ativo, feliz e saudável todos os dias.</p>
+            <div class="service-features">
+              <span>✓ GPS em tempo real</span>
+              <span>✓ Fotos do passeio</span>
+              <span>✓ Cuidador certificado</span>
+            </div>
+          </div>
+        </div>
+        <div class="service-card" data-animate data-delay="100">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1583336663277-620dc1996580?w=600&q=80" alt="Visita ao Veterinário" loading="lazy">
+            <div class="service-overlay">
+              <a href="#contato" class="btn btn-white">Saiba mais</a>
+            </div>
+          </div>
+          <div class="service-body">
+            <span class="service-emoji">🩺</span>
+            <h3>Visita ao Veterinário</h3>
+            <p>Levamos seu pet à consulta com segurança e conforto, sem você precisar sair do trabalho.</p>
+            <div class="service-features">
+              <span>✓ Transporte seguro</span>
+              <span>✓ Relatório pós-consulta</span>
+              <span>✓ Sem estresse</span>
+            </div>
+          </div>
+        </div>
+        <div class="service-card" data-animate data-delay="200">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1526363269865-60998e11d82d?w=600&q=80" alt="Compras no Pet Shop" loading="lazy">
+            <div class="service-overlay">
+              <a href="#contato" class="btn btn-white">Saiba mais</a>
+            </div>
+          </div>
+          <div class="service-body">
+            <span class="service-emoji">🛍️</span>
+            <h3>Compras no Pet Shop</h3>
+            <p>Fazemos as compras e entregamos na sua porta. Ração, brinquedos, acessórios e muito mais.</p>
+            <div class="service-features">
+              <span>✓ Entrega em casa</span>
+              <span>✓ Melhores marcas</span>
+              <span>✓ Sem taxas extras</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS E PREÇOS -->
+  <section class="pricing" id="precos">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Planos e preços</span>
+        <h2>Preços <em>transparentes</em> e justos</h2>
+        <p>Escolha o plano ideal para o seu pet e sua rotina.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card" data-animate>
+          <div class="pricing-img">
+            <img src="https://images.unsplash.com/photo-1553322378-eb94e5966b0c?w=600&q=80" alt="Passeio Simples" loading="lazy">
+          </div>
+          <div class="pricing-body">
+            <div class="pricing-top">
+              <h3>Passeio Simples</h3>
+              <div class="price">
+                <span class="price-currency">R$</span>
+                <span class="price-value">50</span>
+                <span class="price-period">/visita</span>
+              </div>
+            </div>
+            <p>Passeio de 30 minutos para manter seu amigo ativo e feliz.</p>
+            <ul class="pricing-list">
+              <li>✓ Passeio de 30 min</li>
+              <li>✓ Foto no final</li>
+              <li>✓ Relatório por WhatsApp</li>
+            </ul>
+            <a href="#contato" class="btn btn-outline">Escolher plano</a>
+          </div>
+        </div>
+        <div class="pricing-card featured" data-animate data-delay="150">
+          <div class="pricing-badge">Mais popular</div>
+          <div class="pricing-img">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80" alt="Pacote Mensal" loading="lazy">
+          </div>
+          <div class="pricing-body">
+            <div class="pricing-top">
+              <h3>Pacote Mensal</h3>
+              <div class="price">
+                <span class="price-currency">R$</span>
+                <span class="price-value">120</span>
+                <span class="price-period">/semana</span>
+              </div>
+            </div>
+            <p>5 passeios semanais por um preço incrível — é só agendar!</p>
+            <ul class="pricing-list">
+              <li>✓ 5 passeios por semana</li>
+              <li>✓ Relatório diário</li>
+              <li>✓ GPS em tempo real</li>
+              <li>✓ Desconto progressivo</li>
+            </ul>
+            <a href="#contato" class="btn btn-primary">Escolher plano</a>
+          </div>
+        </div>
+        <div class="pricing-card" data-animate data-delay="300">
+          <div class="pricing-img">
+            <img src="https://images.unsplash.com/photo-1583336663277-620dc1996580?w=600&q=80" alt="Plano Completo" loading="lazy">
+          </div>
+          <div class="pricing-body">
+            <div class="pricing-top">
+              <h3>Plano Completo</h3>
+              <div class="price">
+                <span class="price-currency">R$</span>
+                <span class="price-value">280</span>
+                <span class="price-period">/mês</span>
+              </div>
+            </div>
+            <p>Passeios, veterinário e pet shop — tudo incluso para tranquilidade total.</p>
+            <ul class="pricing-list">
+              <li>✓ Passeios ilimitados</li>
+              <li>✓ 1 consulta veterinária</li>
+              <li>✓ 1 compra no pet shop</li>
+              <li>✓ Suporte prioritário</li>
+            </ul>
+            <a href="#contato" class="btn btn-outline">Escolher plano</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="about" id="sobre">
+    <div class="container about-inner">
+      <div class="about-imgs" data-animate>
+        <img class="about-img-main" src="https://images.unsplash.com/photo-1604848698030-c434ba08ece1?w=600&q=80" alt="Cuidado com pet">
+        <img class="about-img-secondary" src="https://images.unsplash.com/photo-1544568100-847a948585b9?w=400&q=80" alt="Pets felizes">
+        <div class="about-badge-float">
+          <strong>+500</strong>
+          <span>Pets felizes</span>
+        </div>
+      </div>
+      <div class="about-content" data-animate data-delay="150">
+        <span class="section-tag">Quem somos</span>
+        <h2>Compromisso com <em>seu pet</em></h2>
+        <p>Aqui, seu bichinho é tratado com todo o carinho e respeito que ele merece. Somos apaixonados por animais e entendemos o quanto eles são importantes para você.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <div class="pillar-icon">💛</div>
+            <div>
+              <strong>Amor e Cuidado Extra</strong>
+              <p>Muita brincadeira e carinho garantidos em cada visita.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🛡️</div>
+            <div>
+              <strong>Ambiente Seguro</strong>
+              <p>Cuidados em espaço protegido e monitorado 24h.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">👁️</div>
+            <div>
+              <strong>Monitoramento Constante</strong>
+              <p>Sempre de olho — nunca descuidamos do bem-estar do seu pet.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contato" class="btn btn-primary">Fale conosco</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="testimonials" id="depoimentos">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">O que dizem</span>
+        <h2>Histórias de <em>clientes felizes</em></h2>
+        <p>Nossos clientes adoram compartilhar como fazemos a diferença na vida dos seus pets.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-animate>
+          <div class="stars">★★★★★</div>
+          <p>"Os passeios fizeram meu cachorro muito mais feliz e menos ansioso! Ele mal espera a hora de ver o cuidador chegar."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1444212477490-ca407925329e?w=100&q=80" alt="Sofia" loading="lazy">
+            <div>
+              <strong>Sofia Mendonça</strong>
+              <span>Tutora do Rex</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate data-delay="100">
+          <div class="stars">★★★★★</div>
+          <p>"Serviço incrível! Muito satisfeito com o cuidado e atenção que dão à minha gata. As fotos que mandam são adoráveis."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1518887499460-71d222eed89d?w=100&q=80" alt="Lucas" loading="lazy">
+            <div>
+              <strong>Lucas Ferreira</strong>
+              <span>Tutor da Mel</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate data-delay="200">
+          <div class="stars">★★★★★</div>
+          <p>"Finalmente posso trabalhar tranquilo sabendo que meu pet está em boas mãos. O relatório pelo WhatsApp é ótimo!"</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1573435567032-ff5982925350?w=100&q=80" alt="Ana" loading="lazy">
+            <div>
+              <strong>Ana Lima</strong>
+              <span>Tutora do Bolinha</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG / DICAS -->
+  <section class="blog" id="blog">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Dicas e novidades</span>
+        <h2>Cuidando do <em>seu pet</em></h2>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card" data-animate>
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1604848698030-c434ba08ece1?w=600&q=80" alt="Felicidade" loading="lazy">
+            <span class="blog-category">Bem-estar</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">21 Mai 2026</span>
+            <h3>Felicidade</h3>
+            <p>Os pets precisam de carinho e cuidados diários. Eles ficam tristes sem passeios. Não deixe seu amigo peludo sofrer.</p>
+            <a href="#" class="blog-link">Ler mais →</a>
+          </div>
+        </div>
+        <div class="blog-card" data-animate data-delay="100">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1573435567032-ff5982925350?w=600&q=80" alt="Saúde" loading="lazy">
+            <span class="blog-category">Saúde</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">21 Mai 2026</span>
+            <h3>Saúde</h3>
+            <p>Visitas regulares ao veterinário são essenciais. Um amigo saudável é um amigo feliz!</p>
+            <a href="#" class="blog-link">Ler mais →</a>
+          </div>
+        </div>
+        <div class="blog-card" data-animate data-delay="200">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1545529468-42764ef8c85f?w=600&q=80" alt="Estilo" loading="lazy">
+            <span class="blog-category">Estilo</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">21 Mai 2026</span>
+            <h3>Estilo</h3>
+            <p>Levar seu pet ao pet shop é mais que um luxo, é um carinho! Eles merecem estar sempre lindos.</p>
+            <a href="#" class="blog-link">Ler mais →</a>
+          </div>
+        </div>
+      </div>
+      <div class="blog-cta" data-animate>
+        <a href="#" class="btn btn-outline">Ver todos os artigos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / CTA -->
+  <section class="contact" id="contato">
+    <div class="container contact-inner">
+      <div class="contact-text" data-animate>
+        <span class="section-tag light">Agende agora</span>
+        <h2>Pronto para deixar seu pet <em>mais feliz?</em></h2>
+        <p>Entre em contato e agende o primeiro serviço. Respondemos em menos de 1 hora!</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span>📍</span>
+            <p>Santa Rosa, Rio Grande do Sul</p>
+          </div>
+          <div class="contact-item">
+            <span>📱</span>
+            <p>(55) 9 9999-9999</p>
+          </div>
+          <div class="contact-item">
+            <span>✉️</span>
+            <p>contato@petsfelizes.com.br</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" data-animate data-delay="150" novalidate>
+        <h3>Envie uma mensagem</h3>
+        <div class="form-group">
+          <label for="name">Seu nome</label>
+          <input type="text" id="name" name="name" placeholder="Maria Silva" required>
+          <span class="form-error" id="name-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="maria@email.com" required>
+          <span class="form-error" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="service">Serviço de interesse</label>
+          <select id="service" name="service" required>
+            <option value="">Selecione um serviço</option>
+            <option>Passeio Simples</option>
+            <option>Pacote Mensal</option>
+            <option>Plano Completo</option>
+            <option>Visita ao Veterinário</option>
+            <option>Compras no Pet Shop</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="4" placeholder="Conte-nos sobre seu pet..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">Enviar mensagem</button>
+        <div class="form-success" id="form-success">
+          ✅ Mensagem enviada! Entraremos em contato em breve.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🐾</span>
+        <strong>Pets Felizes</strong>
+        <p>Cuidando do seu pet com amor e profissionalismo desde 2021.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Serviços</strong>
+        <a href="#servicos">Passeios</a>
+        <a href="#servicos">Veterinário</a>
+        <a href="#servicos">Pet Shop</a>
+      </div>
+      <div class="footer-links">
+        <strong>Empresa</strong>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#blog">Blog</a>
+      </div>
+      <div class="footer-social">
+        <strong>Redes Sociais</strong>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📸 Instagram</a>
+          <a href="#" aria-label="Facebook">👍 Facebook</a>
+          <a href="#" aria-label="WhatsApp">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Pets Felizes. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5555999999999" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    💬
+  </a>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scroll-top" aria-label="Voltar ao topo">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
